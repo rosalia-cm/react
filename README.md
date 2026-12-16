@@ -1,6 +1,6 @@
-# 🎓 Sistema de Gestión Universitaria
+# 🎓 Práctica 4 - React + TypeScript
 
-**Laboratorio práctico 3 · React + TypeScript**
+**Sistema de Gestión Universitaria**
 
 ![React](https://img.shields.io/badge/React-149ECA?style=for-the-badge&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white) ![Oxlint](https://img.shields.io/badge/Oxlint-000000?style=for-the-badge&logo=oxc&logoColor=white)
 
