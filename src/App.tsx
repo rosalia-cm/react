@@ -102,14 +102,17 @@ function App() {
     <div>
       <h1>Sistema de Gestión Universitaria</h1>
 
-      <h2>Listado de estudiantes</h2>
+      <section className="bloque-listado">
+        <h2>Listado de estudiantes</h2>
 
-      <DataTable<Estudiante>
-        datos={listaEstudiantes}
-        columnas={columnas}
-        onGuardar={guardarEstudiante}
-      />
-      <section>
+        <DataTable<Estudiante>
+          datos={listaEstudiantes}
+          columnas={columnas}
+          onGuardar={guardarEstudiante}
+        />
+      </section>
+
+      <section className="bloque-calculo">
         <h2>Cálculo de diferencia entre fechas</h2>
         <p>Fecha de inicio: {fechaInicio.toLocaleDateString('es-ES')}</p>
         <p>Fecha de fin: {fechaFin.toLocaleDateString('es-ES')}</p>

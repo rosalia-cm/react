@@ -4,6 +4,17 @@ table {
   font-size: 16px;
 }
 
+.bloque-listado,
+.bloque-calculo {
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.bloque-calculo {
+  margin-top: 24px;
+  
+}
+
 th,
 td {
   padding: 14px 18px;
